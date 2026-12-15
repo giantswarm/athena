@@ -2,7 +2,7 @@ module github.com/giantswarm/athena
 
 go 1.27.1
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/99designs/gqlgen v0.17.98
